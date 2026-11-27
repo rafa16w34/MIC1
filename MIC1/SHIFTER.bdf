@@ -1123,12 +1123,12 @@ applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "MIR[22]" (rect 10 256 48 268)(font "Arial" ))
+	(text "MIR[23]" (rect 10 256 48 268)(font "Arial" ))
 	(pt 64 272)
 	(pt 0 272)
 )
 (connector
-	(text "MIR[23]" (rect 10 272 48 284)(font "Arial" ))
+	(text "MIR[22]" (rect 10 272 48 284)(font "Arial" ))
 	(pt 64 288)
 	(pt 0 288)
 )

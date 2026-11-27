@@ -1,0 +1,165 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\rafa5\Documents\Quartus-MIC1\RafaelAlves\simulation\qsim
+vCPU
+Z1 Ij8=;Oao>:TX4TY^kmQL@a3
+Z2 V^CN[lOdiNk@z7FSWha<cX3
+Z3 dC:\Users\rafa5\Documents\Quartus-MIC1\RafaelAlves\simulation\qsim
+Z4 w1795785851
+Z5 8MIC1.vo
+Z6 FMIC1.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 n@c@p@u
+Z10 !s100 4ACO^MiEXRzM5eM=?gBho0
+Z11 !s108 1795785852.313000
+Z12 !s107 MIC1.vo|
+Z13 !s90 -work|work|MIC1.vo|
+!i10b 1
+!s85 0
+!s101 -O0
+vCPU_vlg_check_tst
+Z14 I;Tb6kDIBlUI;;;O^a7[IB2
+Z15 V@l_0XmZm`PfEQMfPG<g3[2
+R3
+Z16 w1795785849
+Z17 8CPU_wide_istore.vwf.vt
+Z18 FCPU_wide_istore.vwf.vt
+L0 63
+R7
+r1
+31
+Z19 !s108 1795785852.493000
+Z20 !s107 CPU_wide_istore.vwf.vt|
+Z21 !s90 -work|work|CPU_wide_istore.vwf.vt|
+R8
+Z22 n@c@p@u_vlg_check_tst
+Z23 !s100 ITWBfZ6``@`a:UdnX<A4=1
+!i10b 1
+!s85 0
+!s101 -O0
+vCPU_vlg_sample_tst
+Z24 IBm9W^Gh_iUeGl808[=zc`1
+Z25 VYK3lJI=m4oSl^SmdAR_5e1
+R3
+R16
+R17
+R18
+L0 29
+R7
+r1
+31
+R19
+R20
+R21
+R8
+Z26 n@c@p@u_vlg_sample_tst
+Z27 !s100 A25P;:a83T7B>1h^m[Wc:2
+!i10b 1
+!s85 0
+!s101 -O0
+vCPU_vlg_vec_tst
+Z28 I[@ZDfT14^H<7AP_Ccf9753
+Z29 VJGhMb3eOK0GJGjGadCX2W1
+R3
+R16
+R17
+R18
+Z30 L0 3768
+R7
+r1
+31
+R19
+R20
+R21
+R8
+Z31 n@c@p@u_vlg_vec_tst
+Z32 !s100 icO?0a?CCb<ab^L_VkH0;3
+!i10b 1
+!s85 0
+!s101 -O0
+vMIC1
+Z33 Iel>CONSKCmoPMQCUOTzPW0
+Z34 V;9VOXVGlMEX>8?lheKX9B3
+R3
+Z35 w1795794436
+R5
+R6
+L0 31
+R7
+r1
+31
+R13
+R8
+Z36 n@m@i@c1
+!i10b 1
+Z37 !s100 Z7Xz:1gEb:=1Jo;?VieF12
+!s85 0
+Z38 !s108 1795794437.538000
+R12
+!s101 -O0
+vMIC1_vlg_check_tst
+!i10b 1
+Z39 !s100 a62I8_W6`IzSTg3ZVWQcE3
+Z40 Ie0m7dh?mo?aT0EV;D7ZVO0
+Z41 VhXAFXJg=k=3k_[Hiz1?Cl0
+R3
+Z42 w1795794434
+Z43 8MIC1_iload_iadd.vwf.vt
+Z44 FMIC1_iload_iadd.vwf.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z45 !s108 1795794437.771000
+Z46 !s107 MIC1_iload_iadd.vwf.vt|
+Z47 !s90 -work|work|MIC1_iload_iadd.vwf.vt|
+!s101 -O0
+R8
+Z48 n@m@i@c1_vlg_check_tst
+vMIC1_vlg_sample_tst
+!i10b 1
+Z49 !s100 e;PaCK?O7P;V0F3M`l=H[1
+Z50 I_dOEH@`Wh>T[2Pzi1YGGa2
+Z51 Vj3OIf<LgiaJ<I;F_D9g2n1
+R3
+R42
+R43
+R44
+L0 29
+R7
+r1
+!s85 0
+31
+R45
+R46
+R47
+!s101 -O0
+R8
+Z52 n@m@i@c1_vlg_sample_tst
+vMIC1_vlg_vec_tst
+!i10b 1
+Z53 !s100 PIb7XUL:=MJI?@D6KLTRG0
+Z54 IF?X[MQ63o`H4XLC=2JL7F0
+Z55 Vll?U5ni5@SPXXdg]e;?l:2
+R3
+R42
+R43
+R44
+Z56 L0 5228
+R7
+r1
+!s85 0
+31
+R45
+R46
+R47
+!s101 -O0
+R8
+Z57 n@m@i@c1_vlg_vec_tst

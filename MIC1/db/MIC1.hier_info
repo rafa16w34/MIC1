@@ -1,4 +1,191 @@
-|CPU
+|MIC1
+C_BUS[0] <= CPU:inst.C_BUS[0]
+C_BUS[1] <= CPU:inst.C_BUS[1]
+C_BUS[2] <= CPU:inst.C_BUS[2]
+C_BUS[3] <= CPU:inst.C_BUS[3]
+C_BUS[4] <= CPU:inst.C_BUS[4]
+C_BUS[5] <= CPU:inst.C_BUS[5]
+C_BUS[6] <= CPU:inst.C_BUS[6]
+C_BUS[7] <= CPU:inst.C_BUS[7]
+C_BUS[8] <= CPU:inst.C_BUS[8]
+C_BUS[9] <= CPU:inst.C_BUS[9]
+C_BUS[10] <= CPU:inst.C_BUS[10]
+C_BUS[11] <= CPU:inst.C_BUS[11]
+C_BUS[12] <= CPU:inst.C_BUS[12]
+C_BUS[13] <= CPU:inst.C_BUS[13]
+C_BUS[14] <= CPU:inst.C_BUS[14]
+C_BUS[15] <= CPU:inst.C_BUS[15]
+C_BUS[16] <= CPU:inst.C_BUS[16]
+C_BUS[17] <= CPU:inst.C_BUS[17]
+C_BUS[18] <= CPU:inst.C_BUS[18]
+C_BUS[19] <= CPU:inst.C_BUS[19]
+C_BUS[20] <= CPU:inst.C_BUS[20]
+C_BUS[21] <= CPU:inst.C_BUS[21]
+C_BUS[22] <= CPU:inst.C_BUS[22]
+C_BUS[23] <= CPU:inst.C_BUS[23]
+C_BUS[24] <= CPU:inst.C_BUS[24]
+C_BUS[25] <= CPU:inst.C_BUS[25]
+C_BUS[26] <= CPU:inst.C_BUS[26]
+C_BUS[27] <= CPU:inst.C_BUS[27]
+C_BUS[28] <= CPU:inst.C_BUS[28]
+C_BUS[29] <= CPU:inst.C_BUS[29]
+C_BUS[30] <= CPU:inst.C_BUS[30]
+C_BUS[31] <= CPU:inst.C_BUS[31]
+CLOCK => CPU:inst.CLOCK
+CLOCK => inst500.IN0
+LOADN => CPU:inst.LOADN
+PC[0] <= CPU:inst.PC[0]
+PC[1] <= CPU:inst.PC[1]
+PC[2] <= CPU:inst.PC[2]
+PC[3] <= CPU:inst.PC[3]
+PC[4] <= CPU:inst.PC[4]
+PC[5] <= CPU:inst.PC[5]
+PC[6] <= CPU:inst.PC[6]
+PC[7] <= CPU:inst.PC[7]
+PC[8] <= CPU:inst.PC[8]
+PC[9] <= CPU:inst.PC[9]
+PC[10] <= CPU:inst.PC[10]
+PC[11] <= CPU:inst.PC[11]
+PC[12] <= CPU:inst.PC[12]
+PC[13] <= CPU:inst.PC[13]
+PC[14] <= CPU:inst.PC[14]
+PC[15] <= CPU:inst.PC[15]
+PC[16] <= CPU:inst.PC[16]
+PC[17] <= CPU:inst.PC[17]
+PC[18] <= CPU:inst.PC[18]
+PC[19] <= CPU:inst.PC[19]
+PC[20] <= CPU:inst.PC[20]
+PC[21] <= CPU:inst.PC[21]
+PC[22] <= CPU:inst.PC[22]
+PC[23] <= CPU:inst.PC[23]
+PC[24] <= CPU:inst.PC[24]
+PC[25] <= CPU:inst.PC[25]
+PC[26] <= CPU:inst.PC[26]
+PC[27] <= CPU:inst.PC[27]
+PC[28] <= CPU:inst.PC[28]
+PC[29] <= CPU:inst.PC[29]
+PC[30] <= CPU:inst.PC[30]
+PC[31] <= CPU:inst.PC[31]
+DATA_MEM_ADDR[0] <= CPU:inst.DATA_MEM_ADDR[0]
+DATA_MEM_ADDR[1] <= CPU:inst.DATA_MEM_ADDR[1]
+DATA_MEM_ADDR[2] <= CPU:inst.DATA_MEM_ADDR[2]
+DATA_MEM_ADDR[3] <= CPU:inst.DATA_MEM_ADDR[3]
+DATA_MEM_ADDR[4] <= CPU:inst.DATA_MEM_ADDR[4]
+DATA_MEM_ADDR[5] <= CPU:inst.DATA_MEM_ADDR[5]
+DATA_MEM_ADDR[6] <= CPU:inst.DATA_MEM_ADDR[6]
+DATA_MEM_ADDR[7] <= CPU:inst.DATA_MEM_ADDR[7]
+DATA_MEM_ADDR[8] <= CPU:inst.DATA_MEM_ADDR[8]
+DATA_MEM_ADDR[9] <= CPU:inst.DATA_MEM_ADDR[9]
+DATA_MEM_ADDR[10] <= CPU:inst.DATA_MEM_ADDR[10]
+DATA_MEM_ADDR[11] <= CPU:inst.DATA_MEM_ADDR[11]
+DATA_MEM_ADDR[12] <= CPU:inst.DATA_MEM_ADDR[12]
+DATA_MEM_ADDR[13] <= CPU:inst.DATA_MEM_ADDR[13]
+DATA_MEM_ADDR[14] <= CPU:inst.DATA_MEM_ADDR[14]
+DATA_MEM_ADDR[15] <= CPU:inst.DATA_MEM_ADDR[15]
+DATA_MEM_ADDR[16] <= CPU:inst.DATA_MEM_ADDR[16]
+DATA_MEM_ADDR[17] <= CPU:inst.DATA_MEM_ADDR[17]
+DATA_MEM_ADDR[18] <= CPU:inst.DATA_MEM_ADDR[18]
+DATA_MEM_ADDR[19] <= CPU:inst.DATA_MEM_ADDR[19]
+DATA_MEM_ADDR[20] <= CPU:inst.DATA_MEM_ADDR[20]
+DATA_MEM_ADDR[21] <= CPU:inst.DATA_MEM_ADDR[21]
+DATA_MEM_ADDR[22] <= CPU:inst.DATA_MEM_ADDR[22]
+DATA_MEM_ADDR[23] <= CPU:inst.DATA_MEM_ADDR[23]
+DATA_MEM_ADDR[24] <= CPU:inst.DATA_MEM_ADDR[24]
+DATA_MEM_ADDR[25] <= CPU:inst.DATA_MEM_ADDR[25]
+DATA_MEM_ADDR[26] <= CPU:inst.DATA_MEM_ADDR[26]
+DATA_MEM_ADDR[27] <= CPU:inst.DATA_MEM_ADDR[27]
+DATA_MEM_ADDR[28] <= CPU:inst.DATA_MEM_ADDR[28]
+DATA_MEM_ADDR[29] <= CPU:inst.DATA_MEM_ADDR[29]
+DATA_MEM_ADDR[30] <= CPU:inst.DATA_MEM_ADDR[30]
+DATA_MEM_ADDR[31] <= CPU:inst.DATA_MEM_ADDR[31]
+DATA_MEM_OUT[0] <= CPU:inst.DATA_MEM_OUT[0]
+DATA_MEM_OUT[1] <= CPU:inst.DATA_MEM_OUT[1]
+DATA_MEM_OUT[2] <= CPU:inst.DATA_MEM_OUT[2]
+DATA_MEM_OUT[3] <= CPU:inst.DATA_MEM_OUT[3]
+DATA_MEM_OUT[4] <= CPU:inst.DATA_MEM_OUT[4]
+DATA_MEM_OUT[5] <= CPU:inst.DATA_MEM_OUT[5]
+DATA_MEM_OUT[6] <= CPU:inst.DATA_MEM_OUT[6]
+DATA_MEM_OUT[7] <= CPU:inst.DATA_MEM_OUT[7]
+DATA_MEM_OUT[8] <= CPU:inst.DATA_MEM_OUT[8]
+DATA_MEM_OUT[9] <= CPU:inst.DATA_MEM_OUT[9]
+DATA_MEM_OUT[10] <= CPU:inst.DATA_MEM_OUT[10]
+DATA_MEM_OUT[11] <= CPU:inst.DATA_MEM_OUT[11]
+DATA_MEM_OUT[12] <= CPU:inst.DATA_MEM_OUT[12]
+DATA_MEM_OUT[13] <= CPU:inst.DATA_MEM_OUT[13]
+DATA_MEM_OUT[14] <= CPU:inst.DATA_MEM_OUT[14]
+DATA_MEM_OUT[15] <= CPU:inst.DATA_MEM_OUT[15]
+DATA_MEM_OUT[16] <= CPU:inst.DATA_MEM_OUT[16]
+DATA_MEM_OUT[17] <= CPU:inst.DATA_MEM_OUT[17]
+DATA_MEM_OUT[18] <= CPU:inst.DATA_MEM_OUT[18]
+DATA_MEM_OUT[19] <= CPU:inst.DATA_MEM_OUT[19]
+DATA_MEM_OUT[20] <= CPU:inst.DATA_MEM_OUT[20]
+DATA_MEM_OUT[21] <= CPU:inst.DATA_MEM_OUT[21]
+DATA_MEM_OUT[22] <= CPU:inst.DATA_MEM_OUT[22]
+DATA_MEM_OUT[23] <= CPU:inst.DATA_MEM_OUT[23]
+DATA_MEM_OUT[24] <= CPU:inst.DATA_MEM_OUT[24]
+DATA_MEM_OUT[25] <= CPU:inst.DATA_MEM_OUT[25]
+DATA_MEM_OUT[26] <= CPU:inst.DATA_MEM_OUT[26]
+DATA_MEM_OUT[27] <= CPU:inst.DATA_MEM_OUT[27]
+DATA_MEM_OUT[28] <= CPU:inst.DATA_MEM_OUT[28]
+DATA_MEM_OUT[29] <= CPU:inst.DATA_MEM_OUT[29]
+DATA_MEM_OUT[30] <= CPU:inst.DATA_MEM_OUT[30]
+DATA_MEM_OUT[31] <= CPU:inst.DATA_MEM_OUT[31]
+MBR_OUT[0] <= CPU:inst.MBR_OUT[0]
+MBR_OUT[1] <= CPU:inst.MBR_OUT[1]
+MBR_OUT[2] <= CPU:inst.MBR_OUT[2]
+MBR_OUT[3] <= CPU:inst.MBR_OUT[3]
+MBR_OUT[4] <= CPU:inst.MBR_OUT[4]
+MBR_OUT[5] <= CPU:inst.MBR_OUT[5]
+MBR_OUT[6] <= CPU:inst.MBR_OUT[6]
+MBR_OUT[7] <= CPU:inst.MBR_OUT[7]
+MIR[0] <= CPU:inst.MIR[0]
+MIR[1] <= CPU:inst.MIR[1]
+MIR[2] <= CPU:inst.MIR[2]
+MIR[3] <= CPU:inst.MIR[3]
+MIR[4] <= CPU:inst.MIR[4]
+MIR[5] <= CPU:inst.MIR[5]
+MIR[6] <= CPU:inst.MIR[6]
+MIR[7] <= CPU:inst.MIR[7]
+MIR[8] <= CPU:inst.MIR[8]
+MIR[9] <= CPU:inst.MIR[9]
+MIR[10] <= CPU:inst.MIR[10]
+MIR[11] <= CPU:inst.MIR[11]
+MIR[12] <= CPU:inst.MIR[12]
+MIR[13] <= CPU:inst.MIR[13]
+MIR[14] <= CPU:inst.MIR[14]
+MIR[15] <= CPU:inst.MIR[15]
+MIR[16] <= CPU:inst.MIR[16]
+MIR[17] <= CPU:inst.MIR[17]
+MIR[18] <= CPU:inst.MIR[18]
+MIR[19] <= CPU:inst.MIR[19]
+MIR[20] <= CPU:inst.MIR[20]
+MIR[21] <= CPU:inst.MIR[21]
+MIR[22] <= CPU:inst.MIR[22]
+MIR[23] <= CPU:inst.MIR[23]
+MIR[24] <= CPU:inst.MIR[24]
+MIR[25] <= CPU:inst.MIR[25]
+MIR[26] <= CPU:inst.MIR[26]
+MIR[27] <= CPU:inst.MIR[27]
+MIR[28] <= CPU:inst.MIR[28]
+MIR[29] <= CPU:inst.MIR[29]
+MIR[30] <= CPU:inst.MIR[30]
+MIR[31] <= CPU:inst.MIR[31]
+MIR[32] <= CPU:inst.MIR[32]
+MIR[33] <= CPU:inst.MIR[33]
+MIR[34] <= CPU:inst.MIR[34]
+MIR[35] <= CPU:inst.MIR[35]
+MPC[0] <= CPU:inst.MPC[0]
+MPC[1] <= CPU:inst.MPC[1]
+MPC[2] <= CPU:inst.MPC[2]
+MPC[3] <= CPU:inst.MPC[3]
+MPC[4] <= CPU:inst.MPC[4]
+MPC[5] <= CPU:inst.MPC[5]
+MPC[6] <= CPU:inst.MPC[6]
+MPC[7] <= CPU:inst.MPC[7]
+MPC[8] <= CPU:inst.MPC[8]
+
+
+|MIC1|CPU:inst
 DATA_MEM_write_enable <= UNITYCONTROLLER:inst1.write_enable
 CLOCK => DATAPATH:inst.CLOCK
 CLOCK => UNITYCONTROLLER:inst1.CLOCK
@@ -226,7 +413,7 @@ PC[30] <= DATAPATH:inst.PC[30]
 PC[31] <= DATAPATH:inst.PC[31]
 
 
-|CPU|UNITYCONTROLLER:inst1
+|MIC1|CPU:inst|UNITYCONTROLLER:inst1
 write_enable <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 CLOCK => inst3.CLK
 CLOCK => inst2.IN0
@@ -288,7 +475,7 @@ MPC[7] <= MPC_GENERATOR:inst1.MPC[7]
 MPC[8] <= MPC_GENERATOR:inst1.MPC[8]
 
 
-|CPU|UNITYCONTROLLER:inst1|CONTROLSTORE:inst
+|MIC1|CPU:inst|UNITYCONTROLLER:inst1|CONTROLSTORE:inst
 address[0] => altsyncram:altsyncram_component.address_a[0]
 address[1] => altsyncram:altsyncram_component.address_a[1]
 address[2] => altsyncram:altsyncram_component.address_a[2]
@@ -299,6 +486,8 @@ address[6] => altsyncram:altsyncram_component.address_a[6]
 address[7] => altsyncram:altsyncram_component.address_a[7]
 address[8] => altsyncram:altsyncram_component.address_a[8]
 clock => altsyncram:altsyncram_component.clock0
+clock => boot_done.CLK
+clock => armed.CLK
 q[0] <= altsyncram:altsyncram_component.q_a[0]
 q[1] <= altsyncram:altsyncram_component.q_a[1]
 q[2] <= altsyncram:altsyncram_component.q_a[2]
@@ -327,7 +516,7 @@ q[24] <= altsyncram:altsyncram_component.q_a[24]
 q[25] <= altsyncram:altsyncram_component.q_a[25]
 q[26] <= altsyncram:altsyncram_component.q_a[26]
 q[27] <= altsyncram:altsyncram_component.q_a[27]
-q[28] <= altsyncram:altsyncram_component.q_a[28]
+q[28] <= q.DB_MAX_OUTPUT_PORT_TYPE
 q[29] <= altsyncram:altsyncram_component.q_a[29]
 q[30] <= altsyncram:altsyncram_component.q_a[30]
 q[31] <= altsyncram:altsyncram_component.q_a[31]
@@ -337,7 +526,7 @@ q[34] <= altsyncram:altsyncram_component.q_a[34]
 q[35] <= altsyncram:altsyncram_component.q_a[35]
 
 
-|CPU|UNITYCONTROLLER:inst1|CONTROLSTORE:inst|altsyncram:altsyncram_component
+|MIC1|CPU:inst|UNITYCONTROLLER:inst1|CONTROLSTORE:inst|altsyncram:altsyncram_component
 wren_a => ~NO_FANOUT~
 rden_a => ~NO_FANOUT~
 wren_b => ~NO_FANOUT~
@@ -379,19 +568,19 @@ data_a[33] => ~NO_FANOUT~
 data_a[34] => ~NO_FANOUT~
 data_a[35] => ~NO_FANOUT~
 data_b[0] => ~NO_FANOUT~
-address_a[0] => altsyncram_d581:auto_generated.address_a[0]
-address_a[1] => altsyncram_d581:auto_generated.address_a[1]
-address_a[2] => altsyncram_d581:auto_generated.address_a[2]
-address_a[3] => altsyncram_d581:auto_generated.address_a[3]
-address_a[4] => altsyncram_d581:auto_generated.address_a[4]
-address_a[5] => altsyncram_d581:auto_generated.address_a[5]
-address_a[6] => altsyncram_d581:auto_generated.address_a[6]
-address_a[7] => altsyncram_d581:auto_generated.address_a[7]
-address_a[8] => altsyncram_d581:auto_generated.address_a[8]
+address_a[0] => altsyncram_m881:auto_generated.address_a[0]
+address_a[1] => altsyncram_m881:auto_generated.address_a[1]
+address_a[2] => altsyncram_m881:auto_generated.address_a[2]
+address_a[3] => altsyncram_m881:auto_generated.address_a[3]
+address_a[4] => altsyncram_m881:auto_generated.address_a[4]
+address_a[5] => altsyncram_m881:auto_generated.address_a[5]
+address_a[6] => altsyncram_m881:auto_generated.address_a[6]
+address_a[7] => altsyncram_m881:auto_generated.address_a[7]
+address_a[8] => altsyncram_m881:auto_generated.address_a[8]
 address_b[0] => ~NO_FANOUT~
 addressstall_a => ~NO_FANOUT~
 addressstall_b => ~NO_FANOUT~
-clock0 => altsyncram_d581:auto_generated.clock0
+clock0 => altsyncram_m881:auto_generated.clock0
 clock1 => ~NO_FANOUT~
 clocken0 => ~NO_FANOUT~
 clocken1 => ~NO_FANOUT~
@@ -401,49 +590,49 @@ aclr0 => ~NO_FANOUT~
 aclr1 => ~NO_FANOUT~
 byteena_a[0] => ~NO_FANOUT~
 byteena_b[0] => ~NO_FANOUT~
-q_a[0] <= altsyncram_d581:auto_generated.q_a[0]
-q_a[1] <= altsyncram_d581:auto_generated.q_a[1]
-q_a[2] <= altsyncram_d581:auto_generated.q_a[2]
-q_a[3] <= altsyncram_d581:auto_generated.q_a[3]
-q_a[4] <= altsyncram_d581:auto_generated.q_a[4]
-q_a[5] <= altsyncram_d581:auto_generated.q_a[5]
-q_a[6] <= altsyncram_d581:auto_generated.q_a[6]
-q_a[7] <= altsyncram_d581:auto_generated.q_a[7]
-q_a[8] <= altsyncram_d581:auto_generated.q_a[8]
-q_a[9] <= altsyncram_d581:auto_generated.q_a[9]
-q_a[10] <= altsyncram_d581:auto_generated.q_a[10]
-q_a[11] <= altsyncram_d581:auto_generated.q_a[11]
-q_a[12] <= altsyncram_d581:auto_generated.q_a[12]
-q_a[13] <= altsyncram_d581:auto_generated.q_a[13]
-q_a[14] <= altsyncram_d581:auto_generated.q_a[14]
-q_a[15] <= altsyncram_d581:auto_generated.q_a[15]
-q_a[16] <= altsyncram_d581:auto_generated.q_a[16]
-q_a[17] <= altsyncram_d581:auto_generated.q_a[17]
-q_a[18] <= altsyncram_d581:auto_generated.q_a[18]
-q_a[19] <= altsyncram_d581:auto_generated.q_a[19]
-q_a[20] <= altsyncram_d581:auto_generated.q_a[20]
-q_a[21] <= altsyncram_d581:auto_generated.q_a[21]
-q_a[22] <= altsyncram_d581:auto_generated.q_a[22]
-q_a[23] <= altsyncram_d581:auto_generated.q_a[23]
-q_a[24] <= altsyncram_d581:auto_generated.q_a[24]
-q_a[25] <= altsyncram_d581:auto_generated.q_a[25]
-q_a[26] <= altsyncram_d581:auto_generated.q_a[26]
-q_a[27] <= altsyncram_d581:auto_generated.q_a[27]
-q_a[28] <= altsyncram_d581:auto_generated.q_a[28]
-q_a[29] <= altsyncram_d581:auto_generated.q_a[29]
-q_a[30] <= altsyncram_d581:auto_generated.q_a[30]
-q_a[31] <= altsyncram_d581:auto_generated.q_a[31]
-q_a[32] <= altsyncram_d581:auto_generated.q_a[32]
-q_a[33] <= altsyncram_d581:auto_generated.q_a[33]
-q_a[34] <= altsyncram_d581:auto_generated.q_a[34]
-q_a[35] <= altsyncram_d581:auto_generated.q_a[35]
+q_a[0] <= altsyncram_m881:auto_generated.q_a[0]
+q_a[1] <= altsyncram_m881:auto_generated.q_a[1]
+q_a[2] <= altsyncram_m881:auto_generated.q_a[2]
+q_a[3] <= altsyncram_m881:auto_generated.q_a[3]
+q_a[4] <= altsyncram_m881:auto_generated.q_a[4]
+q_a[5] <= altsyncram_m881:auto_generated.q_a[5]
+q_a[6] <= altsyncram_m881:auto_generated.q_a[6]
+q_a[7] <= altsyncram_m881:auto_generated.q_a[7]
+q_a[8] <= altsyncram_m881:auto_generated.q_a[8]
+q_a[9] <= altsyncram_m881:auto_generated.q_a[9]
+q_a[10] <= altsyncram_m881:auto_generated.q_a[10]
+q_a[11] <= altsyncram_m881:auto_generated.q_a[11]
+q_a[12] <= altsyncram_m881:auto_generated.q_a[12]
+q_a[13] <= altsyncram_m881:auto_generated.q_a[13]
+q_a[14] <= altsyncram_m881:auto_generated.q_a[14]
+q_a[15] <= altsyncram_m881:auto_generated.q_a[15]
+q_a[16] <= altsyncram_m881:auto_generated.q_a[16]
+q_a[17] <= altsyncram_m881:auto_generated.q_a[17]
+q_a[18] <= altsyncram_m881:auto_generated.q_a[18]
+q_a[19] <= altsyncram_m881:auto_generated.q_a[19]
+q_a[20] <= altsyncram_m881:auto_generated.q_a[20]
+q_a[21] <= altsyncram_m881:auto_generated.q_a[21]
+q_a[22] <= altsyncram_m881:auto_generated.q_a[22]
+q_a[23] <= altsyncram_m881:auto_generated.q_a[23]
+q_a[24] <= altsyncram_m881:auto_generated.q_a[24]
+q_a[25] <= altsyncram_m881:auto_generated.q_a[25]
+q_a[26] <= altsyncram_m881:auto_generated.q_a[26]
+q_a[27] <= altsyncram_m881:auto_generated.q_a[27]
+q_a[28] <= altsyncram_m881:auto_generated.q_a[28]
+q_a[29] <= altsyncram_m881:auto_generated.q_a[29]
+q_a[30] <= altsyncram_m881:auto_generated.q_a[30]
+q_a[31] <= altsyncram_m881:auto_generated.q_a[31]
+q_a[32] <= altsyncram_m881:auto_generated.q_a[32]
+q_a[33] <= altsyncram_m881:auto_generated.q_a[33]
+q_a[34] <= altsyncram_m881:auto_generated.q_a[34]
+q_a[35] <= altsyncram_m881:auto_generated.q_a[35]
 q_b[0] <= <GND>
 eccstatus[0] <= <GND>
 eccstatus[1] <= <GND>
 eccstatus[2] <= <GND>
 
 
-|CPU|UNITYCONTROLLER:inst1|CONTROLSTORE:inst|altsyncram:altsyncram_component|altsyncram_d581:auto_generated
+|MIC1|CPU:inst|UNITYCONTROLLER:inst1|CONTROLSTORE:inst|altsyncram:altsyncram_component|altsyncram_m881:auto_generated
 address_a[0] => ram_block1a0.PORTAADDR
 address_a[0] => ram_block1a1.PORTAADDR
 address_a[0] => ram_block1a2.PORTAADDR
@@ -842,28 +1031,19 @@ q_a[34] <= ram_block1a34.PORTADATAOUT
 q_a[35] <= ram_block1a35.PORTADATAOUT
 
 
-|CPU|UNITYCONTROLLER:inst1|MPC_GENERATOR:inst1
-MPC[0] <= inst7[0].DB_MAX_OUTPUT_PORT_TYPE
-MPC[1] <= inst7[1].DB_MAX_OUTPUT_PORT_TYPE
-MPC[2] <= inst7[2].DB_MAX_OUTPUT_PORT_TYPE
-MPC[3] <= inst7[3].DB_MAX_OUTPUT_PORT_TYPE
-MPC[4] <= inst7[4].DB_MAX_OUTPUT_PORT_TYPE
-MPC[5] <= inst7[5].DB_MAX_OUTPUT_PORT_TYPE
-MPC[6] <= inst7[6].DB_MAX_OUTPUT_PORT_TYPE
-MPC[7] <= inst7[7].DB_MAX_OUTPUT_PORT_TYPE
-MPC[8] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
-CLOCK => inst3.CLK
-CLOCK => inst7[7].CLK
-CLOCK => inst7[6].CLK
-CLOCK => inst7[5].CLK
-CLOCK => inst7[4].CLK
-CLOCK => inst7[3].CLK
-CLOCK => inst7[2].CLK
-CLOCK => inst7[1].CLK
-CLOCK => inst7[0].CLK
+|MIC1|CPU:inst|UNITYCONTROLLER:inst1|MPC_GENERATOR:inst1
+MPC[0] <= inst6[0].DB_MAX_OUTPUT_PORT_TYPE
+MPC[1] <= inst6[1].DB_MAX_OUTPUT_PORT_TYPE
+MPC[2] <= inst6[2].DB_MAX_OUTPUT_PORT_TYPE
+MPC[3] <= inst6[3].DB_MAX_OUTPUT_PORT_TYPE
+MPC[4] <= inst6[4].DB_MAX_OUTPUT_PORT_TYPE
+MPC[5] <= inst6[5].DB_MAX_OUTPUT_PORT_TYPE
+MPC[6] <= inst6[6].DB_MAX_OUTPUT_PORT_TYPE
+MPC[7] <= inst6[7].DB_MAX_OUTPUT_PORT_TYPE
+MPC[8] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Z => inst1.IN0
-JAM[0] => inst.IN1
-JAM[1] => inst1.IN1
+JAM[0] => inst1.IN1
+JAM[1] => inst.IN1
 JAM[2] => inst5[7].IN1
 JAM[2] => inst5[6].IN1
 JAM[2] => inst5[5].IN1
@@ -882,17 +1062,25 @@ NEXT_ADDRESS[6] => inst6[6].IN0
 NEXT_ADDRESS[7] => inst6[7].IN0
 NEXT_ADDRESS[8] => inst2.IN1
 N => inst.IN0
-MBR[0] => inst5[0].IN0
-MBR[1] => inst5[1].IN0
-MBR[2] => inst5[2].IN0
-MBR[3] => inst5[3].IN0
-MBR[4] => inst5[4].IN0
-MBR[5] => inst5[5].IN0
-MBR[6] => inst5[6].IN0
-MBR[7] => inst5[7].IN0
+CLOCK => inst7[7].CLK
+CLOCK => inst7[6].CLK
+CLOCK => inst7[5].CLK
+CLOCK => inst7[4].CLK
+CLOCK => inst7[3].CLK
+CLOCK => inst7[2].CLK
+CLOCK => inst7[1].CLK
+CLOCK => inst7[0].CLK
+MBR[0] => inst7[0].DATAIN
+MBR[1] => inst7[1].DATAIN
+MBR[2] => inst7[2].DATAIN
+MBR[3] => inst7[3].DATAIN
+MBR[4] => inst7[4].DATAIN
+MBR[5] => inst7[5].DATAIN
+MBR[6] => inst7[6].DATAIN
+MBR[7] => inst7[7].DATAIN
 
 
-|CPU|DATAPATH:inst
+|MIC1|CPU:inst|DATAPATH:inst
 N <= SHIFTER:inst2.N
 CLOCK => REGISTER_BANK:inst.CLOCK
 LOAD => REGISTER_BANK:inst.LOAD
@@ -1247,7 +1435,7 @@ PC[30] <= REGISTER_BANK:inst.PC[30]
 PC[31] <= REGISTER_BANK:inst.PC[31]
 
 
-|CPU|DATAPATH:inst|SHIFTER:inst2
+|MIC1|CPU:inst|DATAPATH:inst|SHIFTER:inst2
 Z <= inst17.DB_MAX_OUTPUT_PORT_TYPE
 OUTPUT[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUT[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
@@ -1303,8 +1491,8 @@ MIR[18] => ~NO_FANOUT~
 MIR[19] => ~NO_FANOUT~
 MIR[20] => ~NO_FANOUT~
 MIR[21] => ~NO_FANOUT~
-MIR[22] => DECODER_2T04:inst.F0
-MIR[23] => DECODER_2T04:inst.F1
+MIR[22] => DECODER_2T04:inst.F1
+MIR[23] => DECODER_2T04:inst.F0
 MIR[24] => ~NO_FANOUT~
 MIR[25] => ~NO_FANOUT~
 MIR[26] => ~NO_FANOUT~
@@ -1408,7 +1596,7 @@ INPUT[31] => inst3[31].IN1
 N <= inst10[31].DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|SHIFTER:inst2|NOR16:inst15
+|MIC1|CPU:inst|DATAPATH:inst|SHIFTER:inst2|NOR16:inst15
 OUT <= 20.DB_MAX_OUTPUT_PORT_TYPE
 IN9 => 18.IN0
 IN10 => 18.IN1
@@ -1428,7 +1616,7 @@ IN15 => 19.IN2
 IN16 => 19.IN3
 
 
-|CPU|DATAPATH:inst|SHIFTER:inst2|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|SHIFTER:inst2|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1443,7 +1631,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|SHIFTER:inst2|NOR16:inst16
+|MIC1|CPU:inst|DATAPATH:inst|SHIFTER:inst2|NOR16:inst16
 OUT <= 20.DB_MAX_OUTPUT_PORT_TYPE
 IN9 => 18.IN0
 IN10 => 18.IN1
@@ -1463,7 +1651,7 @@ IN15 => 19.IN2
 IN16 => 19.IN3
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1
 COUT <= ULA_8bit:inst3.COUT
 MIR[0] => ~NO_FANOUT~
 MIR[1] => ~NO_FANOUT~
@@ -1614,7 +1802,7 @@ OUTPUT[30] <= ULA_8bit:inst3.OUTPUT[6]
 OUTPUT[31] <= ULA_8bit:inst3.OUTPUT[7]
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3
 COUT <= ULA_1bit:inst8.COUT
 INVA => ULA_1bit:inst8.INVA
 INVA => ULA_1bit:inst7.INVA
@@ -1683,7 +1871,7 @@ OUTPUT[6] <= ULA_1bit:inst7.OUTPUT
 OUTPUT[7] <= ULA_1bit:inst8.OUTPUT
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst8
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst8
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1697,7 +1885,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst8|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst8|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1712,7 +1900,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst7
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1726,7 +1914,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst7|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst7|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1741,7 +1929,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst6
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1755,7 +1943,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst6|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst6|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1770,7 +1958,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst5
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst5
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1784,7 +1972,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst5|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst5|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1799,7 +1987,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst3
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1813,7 +2001,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst3|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst3|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1828,7 +2016,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst2
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst2
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1842,7 +2030,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst2|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst2|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1857,7 +2045,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst1
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst1
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1871,7 +2059,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst1|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst1|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1886,7 +2074,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1900,7 +2088,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst3|ULA_1bit:inst|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -1915,7 +2103,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13
 COUT <= ULA_1bit:inst8.COUT
 INVA => ULA_1bit:inst8.INVA
 INVA => ULA_1bit:inst7.INVA
@@ -1984,7 +2172,7 @@ OUTPUT[6] <= ULA_1bit:inst7.OUTPUT
 OUTPUT[7] <= ULA_1bit:inst8.OUTPUT
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst8
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst8
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -1998,7 +2186,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst8|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst8|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2013,7 +2201,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst7
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2027,7 +2215,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst7|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst7|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2042,7 +2230,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst6
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2056,7 +2244,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst6|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst6|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2071,7 +2259,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst5
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst5
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2085,7 +2273,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst5|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst5|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2100,7 +2288,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst3
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2114,7 +2302,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst3|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst3|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2129,7 +2317,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst2
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst2
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2143,7 +2331,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst2|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst2|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2158,7 +2346,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst1
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst1
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2172,7 +2360,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst1|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst1|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2187,7 +2375,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2201,7 +2389,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst13|ULA_1bit:inst|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2216,7 +2404,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst
 COUT <= ULA_1bit:inst8.COUT
 INVA => ULA_1bit:inst8.INVA
 INVA => ULA_1bit:inst7.INVA
@@ -2285,7 +2473,7 @@ OUTPUT[6] <= ULA_1bit:inst7.OUTPUT
 OUTPUT[7] <= ULA_1bit:inst8.OUTPUT
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst8
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst8
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2299,7 +2487,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst8|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst8|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2314,7 +2502,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst7
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2328,7 +2516,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst7|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst7|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2343,7 +2531,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst6
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2357,7 +2545,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst6|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst6|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2372,7 +2560,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst5
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst5
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2386,7 +2574,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst5|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst5|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2401,7 +2589,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst3
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2415,7 +2603,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst3|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst3|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2430,7 +2618,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst2
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst2
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2444,7 +2632,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst2|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst2|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2459,7 +2647,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst1
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst1
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2473,7 +2661,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst1|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst1|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2488,7 +2676,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2502,7 +2690,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst|ULA_1bit:inst|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2517,7 +2705,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1
 COUT <= ULA_1bit:inst8.COUT
 INVA => ULA_1bit:inst8.INVA
 INVA => ULA_1bit:inst7.INVA
@@ -2586,7 +2774,7 @@ OUTPUT[6] <= ULA_1bit:inst7.OUTPUT
 OUTPUT[7] <= ULA_1bit:inst8.OUTPUT
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst8
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst8
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2600,7 +2788,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst8|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst8|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2615,7 +2803,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst7
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2629,7 +2817,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst7|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst7|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2644,7 +2832,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst6
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2658,7 +2846,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst6|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst6|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2673,7 +2861,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst5
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst5
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2687,7 +2875,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst5|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst5|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2702,7 +2890,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst3
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2716,7 +2904,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst3|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst3|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2731,7 +2919,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst2
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst2
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2745,7 +2933,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst2|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst2|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2760,7 +2948,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst1
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst1
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2774,7 +2962,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst1|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst1|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2789,7 +2977,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst
 COUT <= inst15.DB_MAX_OUTPUT_PORT_TYPE
 B => inst3.IN0
 ENB => inst3.IN1
@@ -2803,7 +2991,7 @@ CIN => inst16.IN0
 OUTPUT <= inst66.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst|DECODER_2T04:inst
+|MIC1|CPU:inst|DATAPATH:inst|ULA_32bit:inst1|ULA_8bit:inst1|ULA_1bit:inst|DECODER_2T04:inst
 S0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 F0 => inst5.IN0
 F0 => inst3.IN1
@@ -2818,7 +3006,7 @@ S2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 S1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst
 ADDRESS[0] <= MAR:inst12.DATA_ADDR[0]
 ADDRESS[1] <= MAR:inst12.DATA_ADDR[1]
 ADDRESS[2] <= MAR:inst12.DATA_ADDR[2]
@@ -3693,7 +3881,7 @@ PC[30] <= PC:inst4.PROGRAM_COUNTER[30]
 PC[31] <= PC:inst4.PROGRAM_COUNTER[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12
 DATA_ADDR[0] <= REGISTER_32bits:inst.OUTPUTB[0]
 DATA_ADDR[1] <= REGISTER_32bits:inst.OUTPUTB[1]
 DATA_ADDR[2] <= REGISTER_32bits:inst.OUTPUTB[2]
@@ -3798,7 +3986,7 @@ IN_C[30] => REGISTER_32bits:inst.A[30]
 IN_C[31] => REGISTER_32bits:inst.A[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -4066,7 +4254,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -4125,7 +4313,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -4184,7 +4372,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -4243,7 +4431,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MAR:inst12|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -4302,7 +4490,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|H:inst19
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|H:inst19
 OUT_B[0] <= REGISTER_32bits:inst.OUTPUTA[0]
 OUT_B[1] <= REGISTER_32bits:inst.OUTPUTA[1]
 OUT_B[2] <= REGISTER_32bits:inst.OUTPUTA[2]
@@ -4407,7 +4595,7 @@ IN_C[30] => REGISTER_32bits:inst.A[30]
 IN_C[31] => REGISTER_32bits:inst.A[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -4675,7 +4863,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -4734,7 +4922,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -4793,7 +4981,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -4852,7 +5040,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|H:inst19|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -4911,7 +5099,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst
 DATA_OUT[0] <= REGISTER_32bits:inst.OUTPUTB[0]
 DATA_OUT[1] <= REGISTER_32bits:inst.OUTPUTB[1]
 DATA_OUT[2] <= REGISTER_32bits:inst.OUTPUTB[2]
@@ -5081,7 +5269,7 @@ OUT_B[30] <= REGISTER_32bits:inst.OUTPUTA[30]
 OUT_B[31] <= REGISTER_32bits:inst.OUTPUTA[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -5349,7 +5537,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -5408,7 +5596,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -5467,7 +5655,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -5526,7 +5714,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MDR:inst|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -5585,7 +5773,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1
 OUT_B[0] <= OUT_B.DB_MAX_OUTPUT_PORT_TYPE
 OUT_B[1] <= OUT_B.DB_MAX_OUTPUT_PORT_TYPE
 OUT_B[2] <= OUT_B.DB_MAX_OUTPUT_PORT_TYPE
@@ -5712,7 +5900,7 @@ OUT_MBR[6] <= REGISTER_32bits:inst.OUTPUTB[6]
 OUT_MBR[7] <= REGISTER_32bits:inst.OUTPUTB[7]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -5980,7 +6168,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -6039,7 +6227,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -6098,7 +6286,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -6157,7 +6345,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -6216,7 +6404,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -6484,7 +6672,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -6543,7 +6731,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -6602,7 +6790,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -6661,7 +6849,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|MBR:inst1|REGISTER_32bits:inst1|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -6720,7 +6908,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15
 OUT_B[0] <= REGISTER_32bits:inst.OUTPUTA[0]
 OUT_B[1] <= REGISTER_32bits:inst.OUTPUTA[1]
 OUT_B[2] <= REGISTER_32bits:inst.OUTPUTA[2]
@@ -6821,7 +7009,7 @@ IN_C[30] => REGISTER_32bits:inst.A[30]
 IN_C[31] => REGISTER_32bits:inst.A[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -7089,7 +7277,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -7148,7 +7336,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -7207,7 +7395,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -7266,7 +7454,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|SP:inst15|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -7325,7 +7513,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10
 OUT_B[0] <= REGISTER_32bits:inst.OUTPUTA[0]
 OUT_B[1] <= REGISTER_32bits:inst.OUTPUTA[1]
 OUT_B[2] <= REGISTER_32bits:inst.OUTPUTA[2]
@@ -7430,7 +7618,7 @@ IN_C[30] => REGISTER_32bits:inst.A[30]
 IN_C[31] => REGISTER_32bits:inst.A[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -7698,7 +7886,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -7757,7 +7945,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -7816,7 +8004,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -7875,7 +8063,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|LV:inst10|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -7934,7 +8122,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16
 OUT_B[0] <= REGISTER_32bits:inst.OUTPUTA[0]
 OUT_B[1] <= REGISTER_32bits:inst.OUTPUTA[1]
 OUT_B[2] <= REGISTER_32bits:inst.OUTPUTA[2]
@@ -8039,7 +8227,7 @@ IN_C[30] => REGISTER_32bits:inst.A[30]
 IN_C[31] => REGISTER_32bits:inst.A[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -8307,7 +8495,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -8366,7 +8554,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -8425,7 +8613,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -8484,7 +8672,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|CPP:inst16|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -8543,7 +8731,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17
 OUT_B[0] <= REGISTER_32bits:inst.OUTPUTA[0]
 OUT_B[1] <= REGISTER_32bits:inst.OUTPUTA[1]
 OUT_B[2] <= REGISTER_32bits:inst.OUTPUTA[2]
@@ -8648,7 +8836,7 @@ IN_C[30] => REGISTER_32bits:inst.A[30]
 IN_C[31] => REGISTER_32bits:inst.A[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -8916,7 +9104,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -8975,7 +9163,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -9034,7 +9222,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -9093,7 +9281,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|TOS:inst17|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -9152,7 +9340,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11
 OUT_B[0] <= REGISTER_32bits:inst.OUTPUTA[0]
 OUT_B[1] <= REGISTER_32bits:inst.OUTPUTA[1]
 OUT_B[2] <= REGISTER_32bits:inst.OUTPUTA[2]
@@ -9257,7 +9445,7 @@ IN_C[30] => REGISTER_32bits:inst.A[30]
 IN_C[31] => REGISTER_32bits:inst.A[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -9525,7 +9713,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -9584,7 +9772,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -9643,7 +9831,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -9702,7 +9890,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|OPC:inst11|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -9761,7 +9949,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4
 OUT_B[0] <= REGISTER_32bits:inst.OUTPUTA[0]
 OUT_B[1] <= REGISTER_32bits:inst.OUTPUTA[1]
 OUT_B[2] <= REGISTER_32bits:inst.OUTPUTA[2]
@@ -9898,7 +10086,7 @@ PROGRAM_COUNTER[30] <= REGISTER_32bits:inst.OUTPUTB[30]
 PROGRAM_COUNTER[31] <= REGISTER_32bits:inst.OUTPUTB[31]
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst
 OUTPUTA[0] <= inst10[0].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[1] <= inst10[1].DB_MAX_OUTPUT_PORT_TYPE
 OUTPUTA[2] <= inst10[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -10166,7 +10354,7 @@ OUTPUT_ENABLE_B => inst11[1].OE
 OUTPUT_ENABLE_B => inst11[0].OE
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst|REGISTER_8bit:inst3
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst|REGISTER_8bit:inst3
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -10225,7 +10413,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst|REGISTER_8bit:inst4
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst|REGISTER_8bit:inst4
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -10284,7 +10472,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst|REGISTER_8bit:inst6
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst|REGISTER_8bit:inst6
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -10343,7 +10531,7 @@ IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
 
 
-|CPU|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst|REGISTER_8bit:inst7
+|MIC1|CPU:inst|DATAPATH:inst|REGISTER_BANK:inst|PC:inst4|REGISTER_32bits:inst|REGISTER_8bit:inst7
 OUT[0] <= inst300099.DB_MAX_OUTPUT_PORT_TYPE
 OUT[1] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
 OUT[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
@@ -10400,5 +10588,520 @@ IN[4] => inst13.DATAIN
 IN[5] => inst16.DATAIN
 IN[6] => inst20.DATAIN
 IN[7] => inst23.DATAIN
+
+
+|MIC1|RAM:inst1
+address_a[0] => altsyncram:altsyncram_component.address_a[0]
+address_a[1] => altsyncram:altsyncram_component.address_a[1]
+address_a[2] => altsyncram:altsyncram_component.address_a[2]
+address_a[3] => altsyncram:altsyncram_component.address_a[3]
+address_a[4] => altsyncram:altsyncram_component.address_a[4]
+address_a[5] => altsyncram:altsyncram_component.address_a[5]
+address_a[6] => altsyncram:altsyncram_component.address_a[6]
+address_a[7] => altsyncram:altsyncram_component.address_a[7]
+address_a[8] => altsyncram:altsyncram_component.address_a[8]
+address_a[9] => altsyncram:altsyncram_component.address_a[9]
+address_a[10] => altsyncram:altsyncram_component.address_a[10]
+address_a[11] => altsyncram:altsyncram_component.address_a[11]
+address_b[0] => altsyncram:altsyncram_component.address_b[0]
+address_b[1] => altsyncram:altsyncram_component.address_b[1]
+address_b[2] => altsyncram:altsyncram_component.address_b[2]
+address_b[3] => altsyncram:altsyncram_component.address_b[3]
+address_b[4] => altsyncram:altsyncram_component.address_b[4]
+address_b[5] => altsyncram:altsyncram_component.address_b[5]
+address_b[6] => altsyncram:altsyncram_component.address_b[6]
+address_b[7] => altsyncram:altsyncram_component.address_b[7]
+address_b[8] => altsyncram:altsyncram_component.address_b[8]
+address_b[9] => altsyncram:altsyncram_component.address_b[9]
+clock => altsyncram:altsyncram_component.clock0
+data_a[0] => altsyncram:altsyncram_component.data_a[0]
+data_a[1] => altsyncram:altsyncram_component.data_a[1]
+data_a[2] => altsyncram:altsyncram_component.data_a[2]
+data_a[3] => altsyncram:altsyncram_component.data_a[3]
+data_a[4] => altsyncram:altsyncram_component.data_a[4]
+data_a[5] => altsyncram:altsyncram_component.data_a[5]
+data_a[6] => altsyncram:altsyncram_component.data_a[6]
+data_a[7] => altsyncram:altsyncram_component.data_a[7]
+data_b[0] => altsyncram:altsyncram_component.data_b[0]
+data_b[1] => altsyncram:altsyncram_component.data_b[1]
+data_b[2] => altsyncram:altsyncram_component.data_b[2]
+data_b[3] => altsyncram:altsyncram_component.data_b[3]
+data_b[4] => altsyncram:altsyncram_component.data_b[4]
+data_b[5] => altsyncram:altsyncram_component.data_b[5]
+data_b[6] => altsyncram:altsyncram_component.data_b[6]
+data_b[7] => altsyncram:altsyncram_component.data_b[7]
+data_b[8] => altsyncram:altsyncram_component.data_b[8]
+data_b[9] => altsyncram:altsyncram_component.data_b[9]
+data_b[10] => altsyncram:altsyncram_component.data_b[10]
+data_b[11] => altsyncram:altsyncram_component.data_b[11]
+data_b[12] => altsyncram:altsyncram_component.data_b[12]
+data_b[13] => altsyncram:altsyncram_component.data_b[13]
+data_b[14] => altsyncram:altsyncram_component.data_b[14]
+data_b[15] => altsyncram:altsyncram_component.data_b[15]
+data_b[16] => altsyncram:altsyncram_component.data_b[16]
+data_b[17] => altsyncram:altsyncram_component.data_b[17]
+data_b[18] => altsyncram:altsyncram_component.data_b[18]
+data_b[19] => altsyncram:altsyncram_component.data_b[19]
+data_b[20] => altsyncram:altsyncram_component.data_b[20]
+data_b[21] => altsyncram:altsyncram_component.data_b[21]
+data_b[22] => altsyncram:altsyncram_component.data_b[22]
+data_b[23] => altsyncram:altsyncram_component.data_b[23]
+data_b[24] => altsyncram:altsyncram_component.data_b[24]
+data_b[25] => altsyncram:altsyncram_component.data_b[25]
+data_b[26] => altsyncram:altsyncram_component.data_b[26]
+data_b[27] => altsyncram:altsyncram_component.data_b[27]
+data_b[28] => altsyncram:altsyncram_component.data_b[28]
+data_b[29] => altsyncram:altsyncram_component.data_b[29]
+data_b[30] => altsyncram:altsyncram_component.data_b[30]
+data_b[31] => altsyncram:altsyncram_component.data_b[31]
+wren_a => altsyncram:altsyncram_component.wren_a
+wren_b => altsyncram:altsyncram_component.wren_b
+q_a[0] <= altsyncram:altsyncram_component.q_a[0]
+q_a[1] <= altsyncram:altsyncram_component.q_a[1]
+q_a[2] <= altsyncram:altsyncram_component.q_a[2]
+q_a[3] <= altsyncram:altsyncram_component.q_a[3]
+q_a[4] <= altsyncram:altsyncram_component.q_a[4]
+q_a[5] <= altsyncram:altsyncram_component.q_a[5]
+q_a[6] <= altsyncram:altsyncram_component.q_a[6]
+q_a[7] <= altsyncram:altsyncram_component.q_a[7]
+q_b[0] <= altsyncram:altsyncram_component.q_b[0]
+q_b[1] <= altsyncram:altsyncram_component.q_b[1]
+q_b[2] <= altsyncram:altsyncram_component.q_b[2]
+q_b[3] <= altsyncram:altsyncram_component.q_b[3]
+q_b[4] <= altsyncram:altsyncram_component.q_b[4]
+q_b[5] <= altsyncram:altsyncram_component.q_b[5]
+q_b[6] <= altsyncram:altsyncram_component.q_b[6]
+q_b[7] <= altsyncram:altsyncram_component.q_b[7]
+q_b[8] <= altsyncram:altsyncram_component.q_b[8]
+q_b[9] <= altsyncram:altsyncram_component.q_b[9]
+q_b[10] <= altsyncram:altsyncram_component.q_b[10]
+q_b[11] <= altsyncram:altsyncram_component.q_b[11]
+q_b[12] <= altsyncram:altsyncram_component.q_b[12]
+q_b[13] <= altsyncram:altsyncram_component.q_b[13]
+q_b[14] <= altsyncram:altsyncram_component.q_b[14]
+q_b[15] <= altsyncram:altsyncram_component.q_b[15]
+q_b[16] <= altsyncram:altsyncram_component.q_b[16]
+q_b[17] <= altsyncram:altsyncram_component.q_b[17]
+q_b[18] <= altsyncram:altsyncram_component.q_b[18]
+q_b[19] <= altsyncram:altsyncram_component.q_b[19]
+q_b[20] <= altsyncram:altsyncram_component.q_b[20]
+q_b[21] <= altsyncram:altsyncram_component.q_b[21]
+q_b[22] <= altsyncram:altsyncram_component.q_b[22]
+q_b[23] <= altsyncram:altsyncram_component.q_b[23]
+q_b[24] <= altsyncram:altsyncram_component.q_b[24]
+q_b[25] <= altsyncram:altsyncram_component.q_b[25]
+q_b[26] <= altsyncram:altsyncram_component.q_b[26]
+q_b[27] <= altsyncram:altsyncram_component.q_b[27]
+q_b[28] <= altsyncram:altsyncram_component.q_b[28]
+q_b[29] <= altsyncram:altsyncram_component.q_b[29]
+q_b[30] <= altsyncram:altsyncram_component.q_b[30]
+q_b[31] <= altsyncram:altsyncram_component.q_b[31]
+
+
+|MIC1|RAM:inst1|altsyncram:altsyncram_component
+wren_a => altsyncram_nns3:auto_generated.wren_a
+rden_a => ~NO_FANOUT~
+wren_b => altsyncram_nns3:auto_generated.wren_b
+rden_b => ~NO_FANOUT~
+data_a[0] => altsyncram_nns3:auto_generated.data_a[0]
+data_a[1] => altsyncram_nns3:auto_generated.data_a[1]
+data_a[2] => altsyncram_nns3:auto_generated.data_a[2]
+data_a[3] => altsyncram_nns3:auto_generated.data_a[3]
+data_a[4] => altsyncram_nns3:auto_generated.data_a[4]
+data_a[5] => altsyncram_nns3:auto_generated.data_a[5]
+data_a[6] => altsyncram_nns3:auto_generated.data_a[6]
+data_a[7] => altsyncram_nns3:auto_generated.data_a[7]
+data_b[0] => altsyncram_nns3:auto_generated.data_b[0]
+data_b[1] => altsyncram_nns3:auto_generated.data_b[1]
+data_b[2] => altsyncram_nns3:auto_generated.data_b[2]
+data_b[3] => altsyncram_nns3:auto_generated.data_b[3]
+data_b[4] => altsyncram_nns3:auto_generated.data_b[4]
+data_b[5] => altsyncram_nns3:auto_generated.data_b[5]
+data_b[6] => altsyncram_nns3:auto_generated.data_b[6]
+data_b[7] => altsyncram_nns3:auto_generated.data_b[7]
+data_b[8] => altsyncram_nns3:auto_generated.data_b[8]
+data_b[9] => altsyncram_nns3:auto_generated.data_b[9]
+data_b[10] => altsyncram_nns3:auto_generated.data_b[10]
+data_b[11] => altsyncram_nns3:auto_generated.data_b[11]
+data_b[12] => altsyncram_nns3:auto_generated.data_b[12]
+data_b[13] => altsyncram_nns3:auto_generated.data_b[13]
+data_b[14] => altsyncram_nns3:auto_generated.data_b[14]
+data_b[15] => altsyncram_nns3:auto_generated.data_b[15]
+data_b[16] => altsyncram_nns3:auto_generated.data_b[16]
+data_b[17] => altsyncram_nns3:auto_generated.data_b[17]
+data_b[18] => altsyncram_nns3:auto_generated.data_b[18]
+data_b[19] => altsyncram_nns3:auto_generated.data_b[19]
+data_b[20] => altsyncram_nns3:auto_generated.data_b[20]
+data_b[21] => altsyncram_nns3:auto_generated.data_b[21]
+data_b[22] => altsyncram_nns3:auto_generated.data_b[22]
+data_b[23] => altsyncram_nns3:auto_generated.data_b[23]
+data_b[24] => altsyncram_nns3:auto_generated.data_b[24]
+data_b[25] => altsyncram_nns3:auto_generated.data_b[25]
+data_b[26] => altsyncram_nns3:auto_generated.data_b[26]
+data_b[27] => altsyncram_nns3:auto_generated.data_b[27]
+data_b[28] => altsyncram_nns3:auto_generated.data_b[28]
+data_b[29] => altsyncram_nns3:auto_generated.data_b[29]
+data_b[30] => altsyncram_nns3:auto_generated.data_b[30]
+data_b[31] => altsyncram_nns3:auto_generated.data_b[31]
+address_a[0] => altsyncram_nns3:auto_generated.address_a[0]
+address_a[1] => altsyncram_nns3:auto_generated.address_a[1]
+address_a[2] => altsyncram_nns3:auto_generated.address_a[2]
+address_a[3] => altsyncram_nns3:auto_generated.address_a[3]
+address_a[4] => altsyncram_nns3:auto_generated.address_a[4]
+address_a[5] => altsyncram_nns3:auto_generated.address_a[5]
+address_a[6] => altsyncram_nns3:auto_generated.address_a[6]
+address_a[7] => altsyncram_nns3:auto_generated.address_a[7]
+address_a[8] => altsyncram_nns3:auto_generated.address_a[8]
+address_a[9] => altsyncram_nns3:auto_generated.address_a[9]
+address_a[10] => altsyncram_nns3:auto_generated.address_a[10]
+address_a[11] => altsyncram_nns3:auto_generated.address_a[11]
+address_b[0] => altsyncram_nns3:auto_generated.address_b[0]
+address_b[1] => altsyncram_nns3:auto_generated.address_b[1]
+address_b[2] => altsyncram_nns3:auto_generated.address_b[2]
+address_b[3] => altsyncram_nns3:auto_generated.address_b[3]
+address_b[4] => altsyncram_nns3:auto_generated.address_b[4]
+address_b[5] => altsyncram_nns3:auto_generated.address_b[5]
+address_b[6] => altsyncram_nns3:auto_generated.address_b[6]
+address_b[7] => altsyncram_nns3:auto_generated.address_b[7]
+address_b[8] => altsyncram_nns3:auto_generated.address_b[8]
+address_b[9] => altsyncram_nns3:auto_generated.address_b[9]
+addressstall_a => ~NO_FANOUT~
+addressstall_b => ~NO_FANOUT~
+clock0 => altsyncram_nns3:auto_generated.clock0
+clock1 => ~NO_FANOUT~
+clocken0 => ~NO_FANOUT~
+clocken1 => ~NO_FANOUT~
+clocken2 => ~NO_FANOUT~
+clocken3 => ~NO_FANOUT~
+aclr0 => ~NO_FANOUT~
+aclr1 => ~NO_FANOUT~
+byteena_a[0] => ~NO_FANOUT~
+byteena_b[0] => ~NO_FANOUT~
+q_a[0] <= altsyncram_nns3:auto_generated.q_a[0]
+q_a[1] <= altsyncram_nns3:auto_generated.q_a[1]
+q_a[2] <= altsyncram_nns3:auto_generated.q_a[2]
+q_a[3] <= altsyncram_nns3:auto_generated.q_a[3]
+q_a[4] <= altsyncram_nns3:auto_generated.q_a[4]
+q_a[5] <= altsyncram_nns3:auto_generated.q_a[5]
+q_a[6] <= altsyncram_nns3:auto_generated.q_a[6]
+q_a[7] <= altsyncram_nns3:auto_generated.q_a[7]
+q_b[0] <= altsyncram_nns3:auto_generated.q_b[0]
+q_b[1] <= altsyncram_nns3:auto_generated.q_b[1]
+q_b[2] <= altsyncram_nns3:auto_generated.q_b[2]
+q_b[3] <= altsyncram_nns3:auto_generated.q_b[3]
+q_b[4] <= altsyncram_nns3:auto_generated.q_b[4]
+q_b[5] <= altsyncram_nns3:auto_generated.q_b[5]
+q_b[6] <= altsyncram_nns3:auto_generated.q_b[6]
+q_b[7] <= altsyncram_nns3:auto_generated.q_b[7]
+q_b[8] <= altsyncram_nns3:auto_generated.q_b[8]
+q_b[9] <= altsyncram_nns3:auto_generated.q_b[9]
+q_b[10] <= altsyncram_nns3:auto_generated.q_b[10]
+q_b[11] <= altsyncram_nns3:auto_generated.q_b[11]
+q_b[12] <= altsyncram_nns3:auto_generated.q_b[12]
+q_b[13] <= altsyncram_nns3:auto_generated.q_b[13]
+q_b[14] <= altsyncram_nns3:auto_generated.q_b[14]
+q_b[15] <= altsyncram_nns3:auto_generated.q_b[15]
+q_b[16] <= altsyncram_nns3:auto_generated.q_b[16]
+q_b[17] <= altsyncram_nns3:auto_generated.q_b[17]
+q_b[18] <= altsyncram_nns3:auto_generated.q_b[18]
+q_b[19] <= altsyncram_nns3:auto_generated.q_b[19]
+q_b[20] <= altsyncram_nns3:auto_generated.q_b[20]
+q_b[21] <= altsyncram_nns3:auto_generated.q_b[21]
+q_b[22] <= altsyncram_nns3:auto_generated.q_b[22]
+q_b[23] <= altsyncram_nns3:auto_generated.q_b[23]
+q_b[24] <= altsyncram_nns3:auto_generated.q_b[24]
+q_b[25] <= altsyncram_nns3:auto_generated.q_b[25]
+q_b[26] <= altsyncram_nns3:auto_generated.q_b[26]
+q_b[27] <= altsyncram_nns3:auto_generated.q_b[27]
+q_b[28] <= altsyncram_nns3:auto_generated.q_b[28]
+q_b[29] <= altsyncram_nns3:auto_generated.q_b[29]
+q_b[30] <= altsyncram_nns3:auto_generated.q_b[30]
+q_b[31] <= altsyncram_nns3:auto_generated.q_b[31]
+eccstatus[0] <= <GND>
+eccstatus[1] <= <GND>
+eccstatus[2] <= <GND>
+
+
+|MIC1|RAM:inst1|altsyncram:altsyncram_component|altsyncram_nns3:auto_generated
+address_a[0] => ram_block1a0.PORTAADDR
+address_a[0] => ram_block1a1.PORTAADDR
+address_a[0] => ram_block1a2.PORTAADDR
+address_a[0] => ram_block1a3.PORTAADDR
+address_a[0] => ram_block1a4.PORTAADDR
+address_a[0] => ram_block1a5.PORTAADDR
+address_a[0] => ram_block1a6.PORTAADDR
+address_a[0] => ram_block1a7.PORTAADDR
+address_a[1] => ram_block1a0.PORTAADDR1
+address_a[1] => ram_block1a1.PORTAADDR1
+address_a[1] => ram_block1a2.PORTAADDR1
+address_a[1] => ram_block1a3.PORTAADDR1
+address_a[1] => ram_block1a4.PORTAADDR1
+address_a[1] => ram_block1a5.PORTAADDR1
+address_a[1] => ram_block1a6.PORTAADDR1
+address_a[1] => ram_block1a7.PORTAADDR1
+address_a[2] => ram_block1a0.PORTAADDR2
+address_a[2] => ram_block1a1.PORTAADDR2
+address_a[2] => ram_block1a2.PORTAADDR2
+address_a[2] => ram_block1a3.PORTAADDR2
+address_a[2] => ram_block1a4.PORTAADDR2
+address_a[2] => ram_block1a5.PORTAADDR2
+address_a[2] => ram_block1a6.PORTAADDR2
+address_a[2] => ram_block1a7.PORTAADDR2
+address_a[3] => ram_block1a0.PORTAADDR3
+address_a[3] => ram_block1a1.PORTAADDR3
+address_a[3] => ram_block1a2.PORTAADDR3
+address_a[3] => ram_block1a3.PORTAADDR3
+address_a[3] => ram_block1a4.PORTAADDR3
+address_a[3] => ram_block1a5.PORTAADDR3
+address_a[3] => ram_block1a6.PORTAADDR3
+address_a[3] => ram_block1a7.PORTAADDR3
+address_a[4] => ram_block1a0.PORTAADDR4
+address_a[4] => ram_block1a1.PORTAADDR4
+address_a[4] => ram_block1a2.PORTAADDR4
+address_a[4] => ram_block1a3.PORTAADDR4
+address_a[4] => ram_block1a4.PORTAADDR4
+address_a[4] => ram_block1a5.PORTAADDR4
+address_a[4] => ram_block1a6.PORTAADDR4
+address_a[4] => ram_block1a7.PORTAADDR4
+address_a[5] => ram_block1a0.PORTAADDR5
+address_a[5] => ram_block1a1.PORTAADDR5
+address_a[5] => ram_block1a2.PORTAADDR5
+address_a[5] => ram_block1a3.PORTAADDR5
+address_a[5] => ram_block1a4.PORTAADDR5
+address_a[5] => ram_block1a5.PORTAADDR5
+address_a[5] => ram_block1a6.PORTAADDR5
+address_a[5] => ram_block1a7.PORTAADDR5
+address_a[6] => ram_block1a0.PORTAADDR6
+address_a[6] => ram_block1a1.PORTAADDR6
+address_a[6] => ram_block1a2.PORTAADDR6
+address_a[6] => ram_block1a3.PORTAADDR6
+address_a[6] => ram_block1a4.PORTAADDR6
+address_a[6] => ram_block1a5.PORTAADDR6
+address_a[6] => ram_block1a6.PORTAADDR6
+address_a[6] => ram_block1a7.PORTAADDR6
+address_a[7] => ram_block1a0.PORTAADDR7
+address_a[7] => ram_block1a1.PORTAADDR7
+address_a[7] => ram_block1a2.PORTAADDR7
+address_a[7] => ram_block1a3.PORTAADDR7
+address_a[7] => ram_block1a4.PORTAADDR7
+address_a[7] => ram_block1a5.PORTAADDR7
+address_a[7] => ram_block1a6.PORTAADDR7
+address_a[7] => ram_block1a7.PORTAADDR7
+address_a[8] => ram_block1a0.PORTAADDR8
+address_a[8] => ram_block1a1.PORTAADDR8
+address_a[8] => ram_block1a2.PORTAADDR8
+address_a[8] => ram_block1a3.PORTAADDR8
+address_a[8] => ram_block1a4.PORTAADDR8
+address_a[8] => ram_block1a5.PORTAADDR8
+address_a[8] => ram_block1a6.PORTAADDR8
+address_a[8] => ram_block1a7.PORTAADDR8
+address_a[9] => ram_block1a0.PORTAADDR9
+address_a[9] => ram_block1a1.PORTAADDR9
+address_a[9] => ram_block1a2.PORTAADDR9
+address_a[9] => ram_block1a3.PORTAADDR9
+address_a[9] => ram_block1a4.PORTAADDR9
+address_a[9] => ram_block1a5.PORTAADDR9
+address_a[9] => ram_block1a6.PORTAADDR9
+address_a[9] => ram_block1a7.PORTAADDR9
+address_a[10] => ram_block1a0.PORTAADDR10
+address_a[10] => ram_block1a1.PORTAADDR10
+address_a[10] => ram_block1a2.PORTAADDR10
+address_a[10] => ram_block1a3.PORTAADDR10
+address_a[10] => ram_block1a4.PORTAADDR10
+address_a[10] => ram_block1a5.PORTAADDR10
+address_a[10] => ram_block1a6.PORTAADDR10
+address_a[10] => ram_block1a7.PORTAADDR10
+address_a[11] => ram_block1a0.PORTAADDR11
+address_a[11] => ram_block1a1.PORTAADDR11
+address_a[11] => ram_block1a2.PORTAADDR11
+address_a[11] => ram_block1a3.PORTAADDR11
+address_a[11] => ram_block1a4.PORTAADDR11
+address_a[11] => ram_block1a5.PORTAADDR11
+address_a[11] => ram_block1a6.PORTAADDR11
+address_a[11] => ram_block1a7.PORTAADDR11
+address_b[0] => ram_block1a0.PORTBADDR
+address_b[0] => ram_block1a1.PORTBADDR
+address_b[0] => ram_block1a2.PORTBADDR
+address_b[0] => ram_block1a3.PORTBADDR
+address_b[0] => ram_block1a4.PORTBADDR
+address_b[0] => ram_block1a5.PORTBADDR
+address_b[0] => ram_block1a6.PORTBADDR
+address_b[0] => ram_block1a7.PORTBADDR
+address_b[1] => ram_block1a0.PORTBADDR1
+address_b[1] => ram_block1a1.PORTBADDR1
+address_b[1] => ram_block1a2.PORTBADDR1
+address_b[1] => ram_block1a3.PORTBADDR1
+address_b[1] => ram_block1a4.PORTBADDR1
+address_b[1] => ram_block1a5.PORTBADDR1
+address_b[1] => ram_block1a6.PORTBADDR1
+address_b[1] => ram_block1a7.PORTBADDR1
+address_b[2] => ram_block1a0.PORTBADDR2
+address_b[2] => ram_block1a1.PORTBADDR2
+address_b[2] => ram_block1a2.PORTBADDR2
+address_b[2] => ram_block1a3.PORTBADDR2
+address_b[2] => ram_block1a4.PORTBADDR2
+address_b[2] => ram_block1a5.PORTBADDR2
+address_b[2] => ram_block1a6.PORTBADDR2
+address_b[2] => ram_block1a7.PORTBADDR2
+address_b[3] => ram_block1a0.PORTBADDR3
+address_b[3] => ram_block1a1.PORTBADDR3
+address_b[3] => ram_block1a2.PORTBADDR3
+address_b[3] => ram_block1a3.PORTBADDR3
+address_b[3] => ram_block1a4.PORTBADDR3
+address_b[3] => ram_block1a5.PORTBADDR3
+address_b[3] => ram_block1a6.PORTBADDR3
+address_b[3] => ram_block1a7.PORTBADDR3
+address_b[4] => ram_block1a0.PORTBADDR4
+address_b[4] => ram_block1a1.PORTBADDR4
+address_b[4] => ram_block1a2.PORTBADDR4
+address_b[4] => ram_block1a3.PORTBADDR4
+address_b[4] => ram_block1a4.PORTBADDR4
+address_b[4] => ram_block1a5.PORTBADDR4
+address_b[4] => ram_block1a6.PORTBADDR4
+address_b[4] => ram_block1a7.PORTBADDR4
+address_b[5] => ram_block1a0.PORTBADDR5
+address_b[5] => ram_block1a1.PORTBADDR5
+address_b[5] => ram_block1a2.PORTBADDR5
+address_b[5] => ram_block1a3.PORTBADDR5
+address_b[5] => ram_block1a4.PORTBADDR5
+address_b[5] => ram_block1a5.PORTBADDR5
+address_b[5] => ram_block1a6.PORTBADDR5
+address_b[5] => ram_block1a7.PORTBADDR5
+address_b[6] => ram_block1a0.PORTBADDR6
+address_b[6] => ram_block1a1.PORTBADDR6
+address_b[6] => ram_block1a2.PORTBADDR6
+address_b[6] => ram_block1a3.PORTBADDR6
+address_b[6] => ram_block1a4.PORTBADDR6
+address_b[6] => ram_block1a5.PORTBADDR6
+address_b[6] => ram_block1a6.PORTBADDR6
+address_b[6] => ram_block1a7.PORTBADDR6
+address_b[7] => ram_block1a0.PORTBADDR7
+address_b[7] => ram_block1a1.PORTBADDR7
+address_b[7] => ram_block1a2.PORTBADDR7
+address_b[7] => ram_block1a3.PORTBADDR7
+address_b[7] => ram_block1a4.PORTBADDR7
+address_b[7] => ram_block1a5.PORTBADDR7
+address_b[7] => ram_block1a6.PORTBADDR7
+address_b[7] => ram_block1a7.PORTBADDR7
+address_b[8] => ram_block1a0.PORTBADDR8
+address_b[8] => ram_block1a1.PORTBADDR8
+address_b[8] => ram_block1a2.PORTBADDR8
+address_b[8] => ram_block1a3.PORTBADDR8
+address_b[8] => ram_block1a4.PORTBADDR8
+address_b[8] => ram_block1a5.PORTBADDR8
+address_b[8] => ram_block1a6.PORTBADDR8
+address_b[8] => ram_block1a7.PORTBADDR8
+address_b[9] => ram_block1a0.PORTBADDR9
+address_b[9] => ram_block1a1.PORTBADDR9
+address_b[9] => ram_block1a2.PORTBADDR9
+address_b[9] => ram_block1a3.PORTBADDR9
+address_b[9] => ram_block1a4.PORTBADDR9
+address_b[9] => ram_block1a5.PORTBADDR9
+address_b[9] => ram_block1a6.PORTBADDR9
+address_b[9] => ram_block1a7.PORTBADDR9
+clock0 => ram_block1a0.CLK0
+clock0 => ram_block1a1.CLK0
+clock0 => ram_block1a2.CLK0
+clock0 => ram_block1a3.CLK0
+clock0 => ram_block1a4.CLK0
+clock0 => ram_block1a5.CLK0
+clock0 => ram_block1a6.CLK0
+clock0 => ram_block1a7.CLK0
+data_a[0] => ram_block1a0.PORTADATAIN
+data_a[1] => ram_block1a1.PORTADATAIN
+data_a[2] => ram_block1a2.PORTADATAIN
+data_a[3] => ram_block1a3.PORTADATAIN
+data_a[4] => ram_block1a4.PORTADATAIN
+data_a[5] => ram_block1a5.PORTADATAIN
+data_a[6] => ram_block1a6.PORTADATAIN
+data_a[7] => ram_block1a7.PORTADATAIN
+data_b[0] => ram_block1a0.PORTBDATAIN
+data_b[1] => ram_block1a1.PORTBDATAIN
+data_b[2] => ram_block1a2.PORTBDATAIN
+data_b[3] => ram_block1a3.PORTBDATAIN
+data_b[4] => ram_block1a4.PORTBDATAIN
+data_b[5] => ram_block1a5.PORTBDATAIN
+data_b[6] => ram_block1a6.PORTBDATAIN
+data_b[7] => ram_block1a7.PORTBDATAIN
+data_b[8] => ram_block1a0.PORTBDATAIN1
+data_b[9] => ram_block1a1.PORTBDATAIN1
+data_b[10] => ram_block1a2.PORTBDATAIN1
+data_b[11] => ram_block1a3.PORTBDATAIN1
+data_b[12] => ram_block1a4.PORTBDATAIN1
+data_b[13] => ram_block1a5.PORTBDATAIN1
+data_b[14] => ram_block1a6.PORTBDATAIN1
+data_b[15] => ram_block1a7.PORTBDATAIN1
+data_b[16] => ram_block1a0.PORTBDATAIN2
+data_b[17] => ram_block1a1.PORTBDATAIN2
+data_b[18] => ram_block1a2.PORTBDATAIN2
+data_b[19] => ram_block1a3.PORTBDATAIN2
+data_b[20] => ram_block1a4.PORTBDATAIN2
+data_b[21] => ram_block1a5.PORTBDATAIN2
+data_b[22] => ram_block1a6.PORTBDATAIN2
+data_b[23] => ram_block1a7.PORTBDATAIN2
+data_b[24] => ram_block1a0.PORTBDATAIN3
+data_b[25] => ram_block1a1.PORTBDATAIN3
+data_b[26] => ram_block1a2.PORTBDATAIN3
+data_b[27] => ram_block1a3.PORTBDATAIN3
+data_b[28] => ram_block1a4.PORTBDATAIN3
+data_b[29] => ram_block1a5.PORTBDATAIN3
+data_b[30] => ram_block1a6.PORTBDATAIN3
+data_b[31] => ram_block1a7.PORTBDATAIN3
+q_a[0] <= ram_block1a0.PORTADATAOUT
+q_a[1] <= ram_block1a1.PORTADATAOUT
+q_a[2] <= ram_block1a2.PORTADATAOUT
+q_a[3] <= ram_block1a3.PORTADATAOUT
+q_a[4] <= ram_block1a4.PORTADATAOUT
+q_a[5] <= ram_block1a5.PORTADATAOUT
+q_a[6] <= ram_block1a6.PORTADATAOUT
+q_a[7] <= ram_block1a7.PORTADATAOUT
+q_b[0] <= ram_block1a0.PORTBDATAOUT
+q_b[1] <= ram_block1a1.PORTBDATAOUT
+q_b[2] <= ram_block1a2.PORTBDATAOUT
+q_b[3] <= ram_block1a3.PORTBDATAOUT
+q_b[4] <= ram_block1a4.PORTBDATAOUT
+q_b[5] <= ram_block1a5.PORTBDATAOUT
+q_b[6] <= ram_block1a6.PORTBDATAOUT
+q_b[7] <= ram_block1a7.PORTBDATAOUT
+q_b[8] <= ram_block1a0.PORTBDATAOUT1
+q_b[9] <= ram_block1a1.PORTBDATAOUT1
+q_b[10] <= ram_block1a2.PORTBDATAOUT1
+q_b[11] <= ram_block1a3.PORTBDATAOUT1
+q_b[12] <= ram_block1a4.PORTBDATAOUT1
+q_b[13] <= ram_block1a5.PORTBDATAOUT1
+q_b[14] <= ram_block1a6.PORTBDATAOUT1
+q_b[15] <= ram_block1a7.PORTBDATAOUT1
+q_b[16] <= ram_block1a0.PORTBDATAOUT2
+q_b[17] <= ram_block1a1.PORTBDATAOUT2
+q_b[18] <= ram_block1a2.PORTBDATAOUT2
+q_b[19] <= ram_block1a3.PORTBDATAOUT2
+q_b[20] <= ram_block1a4.PORTBDATAOUT2
+q_b[21] <= ram_block1a5.PORTBDATAOUT2
+q_b[22] <= ram_block1a6.PORTBDATAOUT2
+q_b[23] <= ram_block1a7.PORTBDATAOUT2
+q_b[24] <= ram_block1a0.PORTBDATAOUT3
+q_b[25] <= ram_block1a1.PORTBDATAOUT3
+q_b[26] <= ram_block1a2.PORTBDATAOUT3
+q_b[27] <= ram_block1a3.PORTBDATAOUT3
+q_b[28] <= ram_block1a4.PORTBDATAOUT3
+q_b[29] <= ram_block1a5.PORTBDATAOUT3
+q_b[30] <= ram_block1a6.PORTBDATAOUT3
+q_b[31] <= ram_block1a7.PORTBDATAOUT3
+wren_a => ram_block1a0.PORTAWE
+wren_a => ram_block1a1.PORTAWE
+wren_a => ram_block1a2.PORTAWE
+wren_a => ram_block1a3.PORTAWE
+wren_a => ram_block1a4.PORTAWE
+wren_a => ram_block1a5.PORTAWE
+wren_a => ram_block1a6.PORTAWE
+wren_a => ram_block1a7.PORTAWE
+wren_b => ram_block1a0.PORTBWE
+wren_b => ram_block1a1.PORTBWE
+wren_b => ram_block1a2.PORTBWE
+wren_b => ram_block1a3.PORTBWE
+wren_b => ram_block1a4.PORTBWE
+wren_b => ram_block1a5.PORTBWE
+wren_b => ram_block1a6.PORTBWE
+wren_b => ram_block1a7.PORTBWE
 
 

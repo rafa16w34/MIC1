@@ -1,0 +1,125 @@
+# do MIC1.do 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module MIC1
+# 
+# Top level modules:
+# 	MIC1
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module MIC1_vlg_sample_tst
+# -- Compiling module MIC1_vlg_check_tst
+# -- Compiling module MIC1_vlg_vec_tst
+# 
+# Top level modules:
+# 	MIC1_vlg_vec_tst
+# vsim -L cycloneiii_ver -L altera_ver -L altera_mf_ver -L 220model_ver -L sgate -c -voptargs=\"+acc\" -t 1ps -novopt work.MIC1_vlg_vec_tst 
+# Loading work.MIC1_vlg_vec_tst
+# Loading work.MIC1
+# Loading cycloneiii_ver.cycloneiii_io_obuf
+# Loading cycloneiii_ver.cycloneiii_io_ibuf
+# Loading cycloneiii_ver.cycloneiii_clkctrl
+# Loading cycloneiii_ver.cycloneiii_mux41
+# Loading cycloneiii_ver.cycloneiii_ena_reg
+# Loading cycloneiii_ver.cycloneiii_ram_block
+# Loading cycloneiii_ver.cycloneiii_ram_register
+# Loading cycloneiii_ver.cycloneiii_ram_pulse_generator
+# Loading altera_ver.dffeas
+# Loading cycloneiii_ver.cycloneiii_lcell_comb
+# Loading work.MIC1_vlg_sample_tst
+# Loading work.MIC1_vlg_check_tst
+# SDF 10.1d Compiler 2012.11 Nov  2 2012
+# 
+# Loading instances from MIC1_v.sdo
+# Loading altera_ver.PRIM_GDFF_LOW
+# Loading timing data from MIC1_v.sdo
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /MIC1_vlg_vec_tst File: MIC1_iload_iadd.vwf.vt
+# ** Error: c:/altera/13.1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneiii_atoms.v(4542): $hold( posedge clk &&& reset:1711 ps, d:1775 ps, 187 ps );
+#    Time: 1775 ps  Iteration: 1  Instance: /MIC1_vlg_vec_tst/i1/\inst|inst1|inst|altsyncram_component|auto_generated|ram_block1a7 /addr_a_register
+# ** Error: c:/altera/13.1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneiii_atoms.v(4542): $hold( posedge clk &&& reset:1968 ps, d:1979 ps, 187 ps );
+#    Time: 1979 ps  Iteration: 1  Instance: /MIC1_vlg_vec_tst/i1/\inst1|altsyncram_component|auto_generated|ram_block1a4 /datain_b_register
+# ** Error: c:/altera/13.1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneiii_atoms.v(4542): $hold( posedge clk &&& reset:1971 ps, d:2004 ps, 187 ps );
+#    Time: 2004 ps  Iteration: 1  Instance: /MIC1_vlg_vec_tst/i1/\inst|inst1|inst|altsyncram_component|auto_generated|ram_block1a0 /addr_a_register
+# ** Error: c:/altera/13.1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneiii_atoms.v(4542): $hold( posedge clk &&& reset:1971 ps, d:2038 ps, 187 ps );
+#    Time: 2038 ps  Iteration: 1  Instance: /MIC1_vlg_vec_tst/i1/\inst|inst1|inst|altsyncram_component|auto_generated|ram_block1a0 /addr_a_register
+# ** Error: c:/altera/13.1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneiii_atoms.v(4542): $hold( posedge clk &&& reset:1971 ps, d:2103 ps, 187 ps );
+#    Time: 2103 ps  Iteration: 0  Instance: /MIC1_vlg_vec_tst/i1/\inst|inst1|inst|altsyncram_component|auto_generated|ram_block1a0 /addr_a_register
+# ** Error: c:/altera/13.1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneiii_atoms.v(4542): $hold( posedge clk &&& reset:1965 ps, d:2104 ps, 187 ps );
+#    Time: 2104 ps  Iteration: 0  Instance: /MIC1_vlg_vec_tst/i1/\inst1|altsyncram_component|auto_generated|ram_block1a2 /addr_a_register
+# ** Error: c:/altera/13.1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneiii_atoms.v(4542): $hold( posedge clk &&& reset:1967 ps, d:2126 ps, 187 ps );
+#    Time: 2126 ps  Iteration: 0  Instance: /MIC1_vlg_vec_tst/i1/\inst1|altsyncram_component|auto_generated|ram_block1a0 /addr_a_register
+# ** Error: c:/altera/13.1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneiii_atoms.v(4542): $hold( posedge clk &&& reset:1965 ps, d:2131 ps, 187 ps );
+#    Time: 2131 ps  Iteration: 0  Instance: /MIC1_vlg_vec_tst/i1/\inst1|altsyncram_component|auto_generated|ram_block1a2 /addr_a_register
+# ERROR! Vector Mismatch for output port PC[8] :: @time = 10000.000 ps
+#      Expected value = 00000000000000000000000000000000
+#      Real value = 00000000000000000000000100000000
+# ERROR! Vector Mismatch for output port C_BUS[8] :: @time = 180000.000 ps
+#      Expected value = 00000000000000000000000000000001
+#      Real value = 00000000000000000000000100000001
+# ERROR! Vector Mismatch for output port C_BUS[4] :: @time = 780000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port C_BUS[5] :: @time = 780000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port C_BUS[6] :: @time = 780000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port C_BUS[7] :: @time = 780000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port C_BUS[8] :: @time = 780000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port C_BUS[9] :: @time = 780000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[4] :: @time = 800000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[5] :: @time = 800000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[6] :: @time = 800000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[7] :: @time = 800000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[8] :: @time = 800000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[9] :: @time = 800000.000 ps
+#      Expected value = 00000000000000000000001111110000
+#      Real value = 00000000000000000000000000000000
+# ERROR! Vector Mismatch for output port C_BUS[9] :: @time = 880000.000 ps
+#      Expected value = 00000000000000000000000001000001
+#      Real value = 00000000000000000000001000000001
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[9] :: @time = 900000.000 ps
+#      Expected value = 00000000000000000000000001000001
+#      Real value = 00000000000000000000001000000001
+# ERROR! Vector Mismatch for output port C_BUS[8] :: @time = 980000.000 ps
+#      Expected value = 00000000000000000000000000000100
+#      Real value = 00000000000000000000000100000100
+# ERROR! Vector Mismatch for output port C_BUS[8] :: @time = 1580000.000 ps
+#      Expected value = 00000000000000000000001111110001
+#      Real value = 00000000000000000000000000000001
+# ERROR! Vector Mismatch for output port C_BUS[9] :: @time = 1580000.000 ps
+#      Expected value = 00000000000000000000001111110001
+#      Real value = 00000000000000000000000000000001
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[9] :: @time = 1600000.000 ps
+#      Expected value = 00000000000000000000001111110001
+#      Real value = 00000000000000000000000000000001
+# ERROR! Vector Mismatch for output port C_BUS[9] :: @time = 1680000.000 ps
+#      Expected value = 00000000000000000000000001000010
+#      Real value = 00000000000000000000001000000010
+# ERROR! Vector Mismatch for output port DATA_MEM_ADDR[9] :: @time = 1700000.000 ps
+#      Expected value = 00000000000000000000000001000010
+#      Real value = 00000000000000000000001000000010
+# ERROR! Vector Mismatch for output port C_BUS[8] :: @time = 1780000.000 ps
+#      Expected value = 00000000000000000000000000000111
+#      Real value = 00000000000000000000000100000111
+#          23 mismatched vectors : Simulation failed !
+# ** Note: $finish    : MIC1_iload_iadd.vwf.vt(5224)
+#    Time: 5 us  Iteration: 0  Instance: /MIC1_vlg_vec_tst/tb_out
